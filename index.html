@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/themify-icons.css">
+    <link rel="stylesheet" href="css/materialize.min.css">
+    <link rel="stylesheet" href="css/owl.carousel.css">
+    <!-- <link rel="stylesheet" href="css/style.css"> -->
+    <link rel="stylesheet" href="css/style.comp.css">
+    <link href="https://fonts.googleapis.com/css?family=Lato:100,300,400,700" rel="stylesheet">
+    <link rel="shortcut icon" type="image/png" href="img/favicon.png">
+    <title>Digital Wealth &mdash; Simplified Investments</title>
+</head>
+<body>
+    <!-- Preloader starts -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+    <!-- Preloader ends -->
+
+    <!-- Header section -->
+    <header class="header">
+        <!-- <div class="header-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col l9 m10">
+                        <ul class="header__top-widget">
+                            <li class="header__top-widget--item">
+                                <a href="#" class="header__top-widget--link">
+                                    <svg class="overview__icon-location">
+                                        <use xlink:href="img/sprite.svg#icon-location-pin"></use>
+                                    </svg>
+                                    96 Ernser Vista Suite 437, Liv, UK
+                                </a>
+                            </li>
+    
+                            <li class="header__top-widget--item">
+                                <a href="#" class="header__top-widget--link">
+                                    <svg class="overview__icon-phone">
+                                        <use xlink:href="img/sprite.svg#icon-old-phone"></use>
+                                    </svg> (123) 456-78-910
+                                </a>
+                            </li>
+    
+                            <li class="header__top-widget--item">
+                                <a href="#" class="header__top-widget--link">
+                                    <svg class="overview__icon-mail">
+                                        <use xlink:href="img/sprite.svg#icon-mail"></use>
+                                    </svg> hello@digitalwealth.uk
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col l3 m2">
+                        <div class="header__top-language">
+                            <style>
+                                
+                            </style>
+                            <select id="languages">
+                              <option value="">Select Language</option>
+                              <option value="en|af">Afrikaans</option>
+                              <option value="en|sq">Albanian</option>
+                              <option value="en|ar">Arabic</option>
+                              <option value="en|hy">Armenian</option>
+                              <option value="en|az">Azerbaijani</option>
+                              <option value="en|eu">Basque</option>
+                              <option value="en|be">Belarusian</option>
+                              <option value="en|bg">Bulgarian</option>
+                              <option value="en|ca">Catalan</option>
+                              <option value="en|zh-CN">Chinese (Simplified)</option>
+                              <option value="en|zh-TW">Chinese (Traditional)</option>
+                              <option value="en|hr">Croatian</option>
+                              <option value="en|cs">Czech</option>
+                              <option value="en|da">Danish</option>
+                              <option value="en|nl">Dutch</option>
+                              <option value="en|en">English</option>
+                              <option value="en|et">Estonian</option>
+                              <option value="en|tl">Filipino</option>
+                              <option value="en|fi">Finnish</option>
+                              <option value="en|fr">French</option>
+                              <option value="en|gl">Galician</option>
+                              <option value="en|ka">Georgian</option>
+                              <option value="en|de">German</option>
+                              <option value="en|el">Greek</option>
+                              <option value="en|ht">Haitian Creole</option>
+                              <option value="en|iw">Hebrew</option>
+                              <option value="en|hi">Hindi</option>
+                              <option value="en|hu">Hungarian</option>
+                              <option value="en|is">Icelandic</option>
+                              <option value="en|id">Indonesian</option>
+                              <option value="en|ga">Irish</option>
+                              <option value="en|it">Italian</option>
+                              <option value="en|ja">Japanese</option>
+                              <option value="en|ko">Korean</option>
+                              <option value="en|lv">Latvian</option>
+                              <option value="en|lt">Lithuanian</option>
+                              <option value="en|mk">Macedonian</option>
+                              <option value="en|ms">Malay</option>
+                              <option value="en|mt">Maltese</option>
+                              <option value="en|no">Norwegian</option>
+                              <option value="en|fa">Persian</option>
+                              <option value="en|pl">Polish</option>
+                              <option value="en|pt">Portuguese</option>
+                              <option value="en|ro">Romanian</option>
+                              <option value="en|ru">Russian</option>
+                              <option value="en|sr">Serbian</option>
+                              <option value="en|sk">Slovak</option>
+                              <option value="en|sl">Slovenian</option>
+                              <option value="en|es">Spanish</option>
+                              <option value="en|sw">Swahili</option>
+                              <option value="en|sv">Swedish</option>
+                              <option value="en|th">Thai</option>
+                              <option value="en|tr">Turkish</option>
+                              <option value="en|uk">Ukrainian</option>
+                              <option value="en|ur">Urdu</option>
+                              <option value="en|vi">Vietnamese</option>
+                              <option value="en|cy">Welsh</option>
+                              <option value="en|yi">Yiddish</option>
+                            </select>
+                            <!- <div id="google_translate_element2"></div> -->
+                          </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="divider"></div> 
+        
+        <!-- TradingView Widget BEGIN -->
+        <div class="tradingview">
+            <div class="tradingview-widget-container height-60">
+                <div class="tradingview-widget-container__widget"></div>
+                <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com" rel="noopener" target="_blank"></a></div>
+                <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
+                {
+                "symbols": [
+                {
+                    "proName": "FOREXCOM:SPXUSD",
+                    "title": "S&P 500"
+                },
+                {
+                    "proName": "FOREXCOM:NSXUSD",
+                    "title": "Nasdaq 100"
+                },
+                {
+                    "proName": "FX_IDC:EURUSD",
+                "title": "EUR/USD"
+                },
+                {
+                    "proName": "BITSTAMP:BTCUSD",
+                    "title": "BTC/USD"
+                },
+                {
+                    "proName": "BITSTAMP:ETHUSD",
+                    "title": "ETH/USD"
+                }
+                ],
+                "showSymbolLogo": true,
+                "colorTheme": "light",
+                "isTransparent": false,
+                "displayMode": "adaptive",
+                "locale": "en"
+            }
+                </script>
+            </div>
+        </div>
+    <!-- TradingView Widget END -->
+
+        <div class="mobile-navigation hide-on-large-only">
+            <input type="checkbox" class="mobile-navigation__checkbox" id="mobile-navi-toggle">
+
+            <label for="mobile-navi-toggle" class="mobile-navigation__button">
+                <span class="mobile-navigation__icon">&nbsp;</span>
+            </label>
+
+            <div class="mobile-navigation__background">&nbsp;</div>
+
+            <div class="mobile-navigation__nav">
+                <ul class="mobile-navigation__list">
+                    <li class="mobile-navigation__item"><a href="index.html" class="mobile-navigation__link">Home</a></li>
+                    <li class="mobile-navigation__item"><a href="about.html" class="mobile-navigation__link">About</a></li>
+                    <li class="mobile-navigation__item"><a href="investments.html" class="mobile-navigation__link">Investments</a></li>
+                    <li class="mobile-navigation__item"><a href="affiliates.html" class="mobile-navigation__link">Affiliates</a></li>
+                    <li class="mobile-navigation__item"><a href="forex.html" class="mobile-navigation__link">Forex</a></li>
+                    <li class="mobile-navigation__item"><a href="contact.php" class="mobile-navigation__link">Contact us</a></li>
+                    </ul>
+            </div>
+        </div>
+
+        <div class="navi">
+            <div class="logo__box">
+                <a href="index.html" class="header__logo"><img src="img/logo.png" alt="digitalwealth logo" class="logo"><span class="logo-name hide-on-med-and-down">Digital wealth&trade;</span></a>
+            </div>
+
+            <div class="navigation hide-on-med-and-down">
+                <ul class="navigation__list">
+                    <li class="navigation__item">
+                        <a href="index.html" class="navigation__link actived">Home</a>
+                    </li>
+    
+                    <li class="navigation__item">
+                        <a href="about.html" class="navigation__link">About</a>
+                    </li>
+    
+                    <li class="navigation__item">
+                        <a href="investments.html" class="navigation__link">Investments</a>
+                    </li>
+    
+                    <li class="navigation__item">
+                        <a href="affiliates.html" class="navigation__link">Affiliates</a>
+                    </li>
+    
+                    <li class="navigation__item">
+                        <a href="forex.html" class="navigation__link">Forex</a>
+                    </li>
+    
+                    <li class="navigation__item">
+                        <a href="contact.php" class="navigation__link">Contact us</a>
+                    </li>
+
+                    <li class="navigation__item">
+                        <a href="#" class=" btn-login">login</a>
+                    </li>
+                </ul> 
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                <div class="col l12 m12 s12">
+                    <div class="header__text-box">
+                        <div>
+                            <h1 class="heading__primary">
+                                <span class="heading__primary--main">True freedom</span>
+                                <span class="heading__primary--sub">is financial freedom</span>
+                            </h1>
+                        </div>
+            
+                        <div>
+                            <a href="#" class="btn-1 btn-first btn-animated">Start your journey now!</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Header section end -->
+
+    <main>
+        <!-- Section info starts -->
+        <section class="section-info js--section-info">
+            <div class="container">
+                <div class="row u-margin-bottom-medium u-center-text">
+                    <h2 class="heading__secondary">EARN PASSIVE INCOME DAILY</h2>
+                </div>
+                <p class="paragraph-1 u-center-text u-margin-bottom-medium">Earn passive income daily from anywhere in the world with best defi/cryptocurrency investment platform doing absolutely nothing</p>
+    
+                <div class="row">
+                    <div class="col s12 m6 l6">
+                        <div class="info-text">
+                            <p class="paragraph u-margin-bottom-medium">
+                                Everyone dreams of financial freedom but only a few gets to their destination. Have you ever thought about financial freedom? Do you plan on how to get financial freedom? <br> A lot of people out there are chasing financial freedom but are doing it absolutely wrong due to lack of information. <br> Finding yourself on this website is the best thing that could have happened to your financial freedom journey because your journey has been shortcuted and financial freedom is only a few steps from you. <br> To reach finacial freedom you don't need the best investment banker or some bunch of sophisticated and diverfisified portfolio of mutual fund, real estate or stocks, you don't need to be the wealthiest or smartest guy in the room either. <br><br> <span class="strong">You only need two things:</span> <br> <span class="strong">1. A job, business or any means of livelihood and <br> 2. is to make the right decisions. And the right decison for you to make now is to join Digital wealth now!!</span> 
+                            </p>
+        
+                            <a href="#" class="btn-text">Join Now! &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="col s12 m6 l6">
+                        <img src="img/info_image.jpg" alt="Digital wealth" class="info-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Section info ends -->
+
+        <!-- Section facts starts -->
+        <section class="section-fact counters">
+            <div class="u-margin-bottom-big u-center-text">
+                <h2 class="heading__secondary">
+                    You can be a part of something big
+                </h2>
+            </div>
+
+            <div class="contain">
+                <div>
+                    <i class="ti-stats-up"></i>
+                    <div class="counterup">15670</div>
+                    <h3>Transactions <br> per hour</h3>
+                </div>
+    
+                <div>
+                    <i class="ti-bar-chart"></i>
+                    <div><span class="counterup">995</span><span>M+</span></div>
+                    <h3>Total <br> Transaction</h3>
+                </div>
+    
+                <div>
+                    <i class="ti-world"></i>
+                    <div class="counterup">160</div>
+                    <h3>Supported <br> Countries</h3>
+                </div>
+    
+                <div>
+                    <i class="ti-medall"></i>
+                    <div class="counterup">18</div>
+                    <h3>Years <br> of Experience</h3>
+                </div>
+            </div>
+        </section>
+        <!-- Section facts end -->
+
+
+        <!-- Section Features starts -->
+        <section class="section-features">
+            <div class="u-margin-bottom-big u-center-text">
+                <h2 class="heading__secondary features-heading">
+                    Our Amazing Features &mdash; Investment for Everyone
+                </h2>
+            </div>
+            <p class="paragraph-1 u-center-text u-margin-bottom-medium">We are a global investment firm dedicated to maximizing profits while minimizing financial risks.</p>
+            
+            <div class="container">
+                <div class="row">
+                    <div class="col m12 l6 s12">
+                        <div class="features u-center-text">
+                            <div class="feature__image">
+                                <img src="img/info_1.png" alt="">
+                            </div>
+                            <div class="feature_title u-margin-bottom-small">Create an account in Minutes</div>
+                            <div class="feature_text">
+                                <p class="u-margin-bottom-tiny">Sign Up - Register and fill in your details and do the required KYC and get your account ready for instant one-tap investment</p>
+                            </div>
+                            <div class="feature_btn">
+                                <a href="#" class="btn-text">Start now &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col m12 l6 s12">
+                        <div class="features u-center-text">
+                            <div class="feature__image">
+                                <img src="img/info_3.png" alt="">
+                            </div>
+                            <div class="feature_title u-margin-bottom-small">investing made easy</div>
+                            <div class="feature_text">
+                                <p class="u-margin-bottom-tiny">
+                                    Choose from five simple starting option - cautious , balanced & adventurous.We’ll take care of the rest!
+                                </p>
+                                <div class="feature_btn">
+                                    <a href="investments.html" class="btn-text">Check out now &rarr;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col m12 l6 s12">
+                        <div class="features u-center-text">
+                            <div class="feature__image">
+                                <img src="img/info_2.png" alt="">
+                            </div>
+                            <div class="feature_title u-margin-bottom-small">Invest from anywhere in the world</div>
+                            <div class="feature_text">
+                                <p>Unlike the traditional financial investment, decentralized finances (DEFIs) are without bounders. So you have access to your money from anywhere in the world. No limitation or intermediaries like banks and other financial institions</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col m12 l6 s12">
+                        <div class="features u-center-text">
+                            <div class="feature__image intro">
+                                <img src="img/intro_small.png" alt="">
+                            </div>
+                            <div class="feature_title u-margin-bottom-small">BUILD YOUR PORFOLIO</div>
+                            <div class="feature_text">
+                                <p>We’ll help you pick an investment strategy that reflects your interests, beliefs and goals.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Section Features ends -->
+
+        <!-- Section community starts -->
+        <section class="section-community">
+            <div class="u-center-text u-margin-bottom-big">
+                <h2 class="heading__secondary">We Trade Cryptocurrency</h2>
+            </div>
+
+            <div class="community">
+                <div class="container">
+                    <div class="row">
+                        <div class="col l4 s12">
+                            <div class="community__card c--1">
+                                <div class="community__card-icon">
+                                    <img src="img/community/1.svg" alt="community-icon">
+                                </div>
+                                <div class="community__card-content">
+                                    <h3 class="heading__tertiary">Simplicity</h3>
+                                    <p>
+                                        We don't complicate investment for our customers. we make investing as simple as creating and account with us and then funding the account. Then our team of financial expert handles the rest
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+    
+                        <div class="col l4 s12">
+                            <div class="community__card c--2">
+                                <div class="community__card-icon">
+                                    <img src="img/community/2.svg" alt="community-icon">
+                                </div>
+                                <div class="community__card-content">
+                                    <h3 class="heading__tertiary">Security</h3>
+                                    <p>
+                                        Our platform is fully secured from flaws and theft. Our team of tech expert make sure your accounts are well secured and updated. You have nothing to worry about. 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+    
+                        <div class="col l4 s12">
+                            <div class="community__card c--3">
+                                <div class="community__card-icon">
+                                    <img src="img/community/3.svg" alt="community-icon">
+                                </div>
+                                <div class="community__card-content">
+                                    <h3 class="heading__tertiary">24/7 Support</h3>
+                                    <p class="u-margin-bottom-tiny">
+                                        Our technical support team hadly go to bed early and are they are often up early to tackle any issue you may be encountering anytime, anyday, anywhere!
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Section community ends -->
+
+
+        <!-- Section deposit starts -->
+        <section class="section-deposit">
+            <div class="u-margin-bottom-big u-center-text">
+                <h2 class="heading__secondary">Convenient Money &mdash; deposit and withdrawal</h2>
+                <p class="paragraph-1">Depositing or withdrawing money is simple.We support several payment methods, which depend on what country your payment account is located in.</p>
+            </div>
+            
+
+            <div class="container">
+                <div class="row-1">
+                    <div class="column order-2">
+                        <div class="feature-item">
+                            <div class="icon">
+                                <div class="icon-inner">
+                                    <img src="img/payment-option/ft1.svg" alt="icon" class="icon-svg">
+                                </div>
+                            </div>
+
+                            <div class="content">
+                                <h3 class="title">No Limits</h3>
+                                <p>Deposit - instantaneous</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="icon">
+                                <div class="icon-inner">
+                                    <img src="img/payment-option/ft2.svg" alt="icon" class="icon-svg">
+                                </div>
+                            </div>
+
+                            <div class="content">
+                                <h3 class="title">24/7 withdrawal</h3>
+                                <p>Unlimited maximum withdrawal amount</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="column order-1">
+                        <div class="biggest-circle">
+                            <span class="circle-one"></span>
+                            <span class="circle-two"></span>
+                            <span class="circle-three"></span>
+                            <span class="circle-four"></span>
+                            
+                            <a href="investments.html" class="card-item">
+                                <span class="icon"><img src="img/payment-option/bitcoin.svg" alt="crypto-icon"></span>
+                                <span class="caption">Bitcoin</span>
+                            </a>
+    
+                            <a href="investments.html" class="card-item">
+                                <span class="icon"><img src="img/payment-option/ethereum.svg" alt="crypto-icon"></span>
+                                <span class="caption">Ethereum</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Section deposit ends -->
+
+        <!-- Section affiliate starts -->
+        <section class="section-affiliates">
+            <div class="container">
+                <div class="u-margin-bottom-big u-center-text">
+                    <h2 class="heading__secondary affiliate-heading">
+                        Earn big with our affiliate program 
+                    </h2>
+                </div>
+
+                <div class="row">
+                    <div class="col l6">
+                        <div class="row">
+                            <div class="col m6 s12">
+                                <div class="affiliate-item u-center-text">
+                                    <div class="icon">
+                                        <img src="img/affiliate-features/1.svg" alt="affiliate-icons">
+                                    </div>
+                                    <span class="subtitle">enjoy unlimited</span>
+                                    <h3 class="title">Commissions</h3>
+                                </div>
+                            </div>
+
+                            <div class="col m6 s12">
+                                <div class="affiliate-item u-center-text">
+                                    <div class="icon">
+                                        <img src="img/affiliate-features/2.svg" alt="affiliate-icons">
+                                    </div>
+                                    <span class="subtitle">Extra bonus and</span>
+                                    <h3 class="title">Promotions</h3>
+                                </div>
+                            </div>
+
+                            <div class="col m6 s12">
+                                <div class="affiliate-item u-center-text">
+                                    <div class="icon">
+                                        <img src="img/affiliate-features/3.svg" alt="affiliate-icons">
+                                    </div>
+                                    <span class="subtitle">24/7 Expert</span>
+                                    <h3 class="title">Support</h3>
+                                </div>
+                            </div>
+
+                            <div class="col m6 s12">
+                                <div class="affiliate-item u-center-text">
+                                    <div class="icon">
+                                        <img src="img/affiliate-features/4.svg" alt="affiliate-icons">
+                                    </div>
+                                    <span class="subtitle">joining is</span>
+                                    <h3 class="title">free & easy</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col l5 left-marg">
+                        <p class="para-1">
+                            Our affiliate program can increase your income by receiving percentage from the purchases made by your referrals into.
+                        </p>
+
+                        <p class="para-2">
+                            Invite other users (for example, your friends, co-workers, etc.) to join the project. After registration they will be your referrals; and if they purchase any item on our web site you receive 24% reward.
+                        </p>
+
+                        <a href="affiliates.html" class="btn-text">Start earning now!</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Section affiliates ends -->
+
+        <!-- Section calculator starts -->
+        <section class="section-calculator">
+            <div class="u-center-text u-margin-bottom-big">
+                <h2 class="heading__secondary">
+                    Cryptocurrency calculator
+                </h2>
+            </div>
+
+            <div class="container" style="font-size: 1.4rem !important;">
+                <!-- Cryptocurrency calculator starts -->
+                <crypto-converter-widget shadow symbol live background-color="#72147e" border-radius="0.39rem" font-size="1.4rem" fiat="united-states-dollar" crypto="bitcoin" amount="1" decimal-places="2">
+                    <a href="https://cr.today/" target="_blank" rel="noopener">Converter Widget</a>
+                </crypto-converter-widget>
+                <script async src="https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget/dist/latest.min.js"></script>
+                <!-- Cryptocurrency calculator starts -->
+            </div>
+        </section>
+        <!-- Section calculator ends -->
+
+
+        <!-- Section testimonials starts -->
+        <section class="section-testimonials spad">
+            <div class="u-center-text u-margin-bottom-big">
+                <h2 class="heading__secondary">
+                    What Our Clients are saying about us
+                </h2>
+            </div>
+
+            <div class="test-in-wrap">
+                <div class="container">
+                    <div class="row">
+                        <div id="testimonial-slider" class="owl-carousel">
+                            <!-- 1 -->
+                            <div class="test-in">
+                                <div class="test-in-content">
+                                    <h1>heading</h1>
+                                    <p>
+                                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ea, praesentium dignissimos animi rem facilis repudiandae nam tempora est illo culpa!
+                                    </p>
+                                </div>
+                                <div class="test-in-image">
+                                    <div class="image set-bg" data-setbg="img/review/1.jpg"></div>
+                                    <h2>Client name
+                                        <br>
+                                        <span>Designation</span>
+                                    </h2>
+                                </div>
+                            </div>
+        
+                             <!-- 2 -->
+                             <div class="test-in">
+                                <div class="test-in-content">
+                                    <h1>heading</h1>
+                                    <p>
+                                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ea, praesentium dignissimos animi rem facilis repudiandae nam tempora est illo culpa!
+                                    </p>
+                                </div>
+                                <div class="test-in-image">
+                                    <div class="image set-bg" data-setbg="img/review/2.jpg"></div>
+                                    <h2>Client name
+                                        <br>
+                                        <span>Designation</span>
+                                    </h2>
+                                </div>
+                            </div>
+        
+                             <!-- 3 -->
+                             <div class="test-in">
+                                <div class="test-in-content">
+                                    <h1>heading</h1>
+                                    <p>
+                                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ea, praesentium dignissimos animi rem facilis repudiandae nam tempora est illo culpa!
+                                    </p>
+                                </div>
+                                <div class="test-in-image">
+                                    <div class="image set-bg" data-setbg="img/review/3.jpg"></div>
+                                    <h2>Client name
+                                        <br>
+                                        <span>Designation</span>
+                                    </h2>
+                                </div>
+                            </div>
+        
+                             <!-- 6 -->
+                             <div class="test-in">
+                                <div class="test-in-content">
+                                    <h1>heading</h1>
+                                    <p>
+                                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ea, praesentium dignissimos animi rem facilis repudiandae nam tempora est illo culpa!
+                                    </p>
+                                </div>
+                                <div class="test-in-image">
+                                    <div class="image set-bg" data-setbg="img/review/6.jpg"></div>
+                                    <h2>Client name
+                                        <br>
+                                        <span>Designation</span>
+                                    </h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Section testimonials ends -->
+
+
+        <!-- Section transaction starts -->
+        <section class="section-transaction">
+            <div class="u-center-text u-margin-bottom-big">
+                <h2 class="heading__secondary">
+                    Latest transactions
+                </h2>
+                <p class="paragraph-1">
+                    Fast deposits and Withdrawals
+                </p>
+            </div>
+        
+            <div class="container">
+                <div class="tab-container">
+                    <div class="button-container">
+                        <button onclick="showPanel(0,'#fff')">Deposits</button>
+                        <button onclick="showPanel(1,'#f9f9f9')">Withdrawals</button>
+                    </div>
+            
+                    <div class="tabPanel">
+                        <table class="table-transaction centered">3
+                            <thead>
+                                <tr>
+                                    <th>S/n</th>
+                                    <th>Identity</th>
+                                    <th>Name</th>
+                                    <th>Amount</th>
+                                    <th>Date</th>
+                                    <th>Currency</th>
+                                </tr>
+                            </thead>
+            
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td><div class="image set-bg" data-setbg="img/review/2.jpg"></div></td>
+                                    <td>ben givins</td>
+                                    <td>$430</td>
+                                    <td>31-05-2021</td>
+                                    <td><img src="img/payment/Etherium.png" alt="btc" style="height: 25px;"></td>
+                                </tr>
+            
+                                <tr>
+                                    <td>2</td>
+                                    <td><div class="image set-bg" data-setbg="img/review/1.jpg"></div></td>
+                                    <td>ben givins</td>
+                                    <td>$430</td>
+                                    <td>31-05-2021</td>
+                                    <td><img src="img/payment/Bitcoin.png" alt="btc" style="height: 25px;"></td>
+                                </tr>
+            
+                                <tr>
+                                    <td>3</td>
+                                    <td><div class="image set-bg" data-setbg="img/review/1.jpg"></div></td>
+                                    <td>ben givins</td>
+                                    <td>$430</td>
+                                    <td>31-05-2021</td>
+                                    <td><img src="img/payment/Bitcoin.png" alt="btc" style="height: 25px;"></td>
+                                </tr>
+            
+                                <tr>
+                                    <td>4</td>
+                                    <td><div class="image set-bg" data-setbg="img/review/3.jpg"></div></td>
+                                    <td>Sarah Givins</td>
+                                    <td>$430</td>
+                                    <td>31-05-2021</td>
+                                    <td><img src="img/payment/BitcoinCash.png" alt="btc" style="height: 25px;"></td>
+                                </tr>
+            
+                                <tr>
+                                    <td>5</td>
+                                    <td><div class="image set-bg" data-setbg="img/review/2.jpg"></div></td>
+                                    <td>Luke Mink</td>
+                                    <td>$430</td>
+                                    <td>31-05-2021</td>
+                                    <td><img src="img/payment/Etherium.png" alt="btc" style="height: 25px;"></td>
+                                </tr>
+            
+                                <tr>
+                                    <td>6</td>
+                                    <td><div class="image set-bg" data-setbg="img/review/6.jpg"></div></td>
+                                    <td>Ben Givins</td>
+                                    <td>$430</td>
+                                    <td>31-05-2021</td>
+                                    <td><img src="img/payment/Bitcoin.png" alt="btc" style="height: 25px;"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+        
+                    <div class="tabPanel">
+                        <table class="table-transaction centered">
+                            <thead>
+                                <tr>
+                                    <th>S/n</th>
+                                    <th>Identity</th>
+                                    <th>Name</th>
+                                    <th>Amount</th>
+                                    <th>Date</th>
+                                    <th>Currency</th>
+                                </tr>
+                            </thead>
+            
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td><div class="image set-bg" data-setbg="img/review/2.jpg"></div></td>
+                                    <td>Luke Mink</td>
+                                    <td>-$430</td>
+                                    <td>31-05-2021</td>
+                                    <td><img src="img/payment/Etherium.png" alt="btc" style="height: 25px;"></td>
+                                </tr>
+            
+                                <tr>
+                                    <td>2</td>
+                                    <td><div class="image set-bg" data-setbg="img/review/1.jpg"></div></td>
+                                    <td>ben givins</td>
+                                    <td>$430</td>
+                                    <td>31-05-2021</td>
+                                    <td><img src="img/payment/Bitcoin.png" alt="btc" style="height: 25px;"></td>
+                                </tr>
+            
+                                <tr>
+                                    <td>3</td>
+                                    <td><div class="image set-bg" data-setbg="img/review/3.jpg"></div></td>
+                                    <td>Sarah givins</td>
+                                    <td>$430</td>
+                                    <td>31-05-2021</td>
+                                    <td><img src="img/payment/Bitcoin.png" alt="btc" style="height: 25px;"></td>
+                                </tr>
+            
+                                <tr>
+                                    <td>4</td>
+                                    <td><div class="image set-bg" data-setbg="img/review/3.jpg"></div></td>
+                                    <td>Sarah givins</td>
+                                    <td>$430</td>
+                                    <td>31-05-2021</td>
+                                    <td><img src="img/payment/BitcoinCash.png" alt="btc" style="height: 25px;"></td>
+                                </tr>
+            
+                                <tr>
+                                    <td>5</td>
+                                    <td><div class="image set-bg" data-setbg="img/review/1.jpg"></div></td>
+                                    <td>ben givins</td>
+                                    <td>$430</td>
+                                    <td>31-05-2021</td>
+                                    <td><img src="img/payment/Etherium.png" alt="btc" style="height: 25px;"></td>
+                                </tr>
+            
+                                <tr>
+                                    <td>6</td>
+                                    <td><div class="image set-bg" data-setbg="img/review/2.jpg"></div></td>
+                                    <td>Luke mink</td>
+                                    <td>$430</td>
+                                    <td>31-05-2021</td>
+                                    <td><img src="img/payment/Bitcoin.png" alt="btc" style="height: 25px;"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row flexxed justify-content-center center">
+                    <div class="col l9 center">
+                        <div class="footer__heading">
+                            <span class="footer__heading--subtitle">Subscribe to Digital Wealth</span>
+                            <h2 class="footer__heading--title">To Enjoy Exclusive Benefits</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row flexxed justify-content-center center">
+                    <div class="col l9 m6 center">
+                        <div class="footer-form">
+                            <form action="#" class="subscribe-form">
+                                <input type="email" name="Subs_email" id="subs_email" placeholder="Enter your Email Address">
+                                <button type="submit" class="subs_button">Subscribe</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row flexxed justify-content-center mb-3">
+                    <div class="col l3 m6 s12">
+                        <div class="footer__widget">
+                            <h3 class="footer__widget--title">About us</h3>
+                            <ul class="footer__menu--list">
+                                <li class="footer__menu--item">
+                                    <a href="about.html" class="footer__menu--link">About</a>
+                                </li>
+                                <li class="footer__menu--item">
+                                    <a href="contact.php" class="footer__menu--link">Contact us</a>
+                                </li>
+                                <li class="footer__menu--item">
+                                    <a href="investments.html" class="footer__menu--link">Our Plans</a>
+                                </li>
+                                <li class="footer__menu--item">
+                                    <a href="affiliates.html" class="footer__menu--link">Affiliate</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col l3 m6 s12">
+                        <div class="footer__widget">
+                            <h3 class="footer__widget--title">My Account</h3>
+                            <ul class="footer__menu--list">
+                                <li class="footer__menu--item">
+                                    <a href="#" class="footer__menu--link">Manage your Account</a>
+                                </li>
+                                <li class="footer__menu--item">
+                                    <a href="#" class="footer__menu--link">Deposit</a>
+                                </li>
+                                <li class="footer__menu--item">
+                                    <a href="#" class="footer__menu--link">Withdrawal</a>
+                                </li>
+                                <li class="footer__menu--item">
+                                    <a href="#" class="footer__menu--link">Investments</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col l3 m6 s12">
+                        <div class="footer__widget">
+                            <h3 class="footer__widget--title">Help Center</h3>
+                            <ul class="footer__menu--list">
+                                <li class="footer__menu--item">
+                                    <a href="contact.php" class="footer__menu--link">Direct Contact</a>
+                                </li>
+                                <li class="footer__menu--item">
+                                    <a href="termsandcondtion.html" class="footer__menu--link">Terms and Conditions</a>
+                                </li>
+                                <li class="footer__menu--item">
+                                    <a href="whatweoffer.html" class="footer__menu--link">What we offer</a>
+                                </li>
+                                <li class="footer__menu--item">
+                                    <a href="privacypolicy.html" class="footer__menu--link">Privacy and Policy</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col l3 m6 s12">
+                        <div class="footer__widget">
+                            <h3 class="footer__widget--title">Contact</h3>
+                            <ul class="footer__menu--list">
+                                <li class="footer__menu--item">
+                                    <a href="#" class="footer__menu--link">76 buglars lane, Manchester, UK</a>
+                                </li>
+                                <li class="footer__menu--item">
+                                    <a href="#" class="footer__menu--link">96 Ernser Vista Suite 437, liv, UK</a>
+                                </li>
+                                <li class="footer__menu--item">
+                                    <a href="#" class="footer__menu--link">+442687839709</a>
+                                </li>
+                                <li class="footer__menu--item">
+                                    <a href="#" class="footer__menu--link">hello@digitalwealth.uk</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row flexxed justify-content-center">
+                    <div class="col l8 centered">
+                        <div class="copyright-text">
+                            <p>
+                                Copyright &copy; 2021. All rights reserved by <a href="index.html" class="copyright-link">Digital wealth</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Back To Top Starts  -->
+    <a href="#" id="back-to-top" class="back-to-top"><i class="ti-arrow-up"></i></a>
+    <!-- Back To Top Ends  -->
+
+<script src="js/jquery-3.5.1.min.js"></script>
+<script src="js/owl.carousel.min.js"></script>
+<script src="js/jquery.waypoints.min.js"></script>
+<script src="js/jquery.countup.min.js"></script>
+<script src="js/materialize.min.js"></script>
+<script src="js/script.js"></script>
+<script>
+    $(".counterup").countUp({
+    delay: 10,
+    time: 1000
+    });
+</script>
+</body>
+</html>
