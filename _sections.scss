@@ -1,0 +1,250 @@
+.section-info {
+  padding: 15rem 0;
+
+  @media only screen and (max-width: 992px) {
+    padding: 8rem 0;
+  }
+}
+
+.info-text {
+  margin-bottom: 4rem;
+}
+
+.info-image {
+  max-width: 100%;
+  height: auto;
+}
+
+.section-fact {
+  padding: 5rem 0;
+  margin-bottom: 10rem;
+  background: linear-gradient(to right, (#72147ebd), (#991baabf));
+}
+
+.section-features {
+  background-color: #f7f7f7;
+  padding: 25rem 0;
+  margin-top: -10rem;
+
+  @media only screen and (max-width: 992px) {
+    padding: 15rem 0;
+  }
+}
+
+.features {
+  margin-bottom: 4rem;
+}
+
+.feature {
+  &__image {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 2rem;
+    margin: 0 auto;
+
+    & img {
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  &_title {
+    text-transform: uppercase;
+    font-size: 2rem;
+    font-weight: 700;
+  }
+
+  &_text {
+    font-size: 1.5rem;
+    font-weight: 400;
+  }
+}
+
+.section-community {
+  margin-top: -100px;
+}
+
+.community {
+  background: linear-gradient(to right bottom, (#72147ebd), (#991baa59)),
+    url(../img/see-crypto.jpg);
+  background-size: cover;
+  padding: 20rem 0;
+  margin-top: -7rem;
+  background-position: center;
+
+  &__card {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 2.5rem 1.5rem;
+    border-radius: 3px;
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 4rem;
+    backface-visibility: hidden;
+
+    &:not(:last-of-type) {
+      margin-right: 2rem;
+    }
+  }
+}
+
+.c--2 {
+  position: relative;
+  top: -10rem;
+  left: 0;
+
+  @media only screen and (max-width: 992px) {
+    top: 0;
+  }
+}
+
+.section-deposit {
+  padding: 10rem 0;
+  background-color: #f7f7f7;
+  position: relative;
+}
+
+.section-affiliates {
+  padding: 10rem 0;
+  background-color: #f7f7f7;
+
+  .para-1 {
+    margin-top: 8rem;
+    font-size: 2.4rem;
+    margin-bottom: 2rem;
+
+    @include respond(tab-port) {
+      margin-top: 0;
+    }
+  }
+
+  .para-2 {
+    font-size: 1.8rem;
+    margin-bottom: 6rem;
+
+    @include respond(tab-port) {
+      margin-bottom: 3rem;
+    }
+  }
+
+  .btn-login {
+    color: #555;
+    font-weight: 400;
+
+    &:hover {
+      color: var(--color-primary);
+      background-color: var(--color-tertiary_2);
+    }
+  }
+}
+
+.left-marg {
+  margin-left: 4rem !important;
+
+  @include respond(tab-port) {
+    margin-left: 0 !important;
+  }
+}
+
+.section-testimonials {
+  padding: 5rem 0;
+  background-color: #f7f7f7;
+
+  @include respond(tab-port) {
+    text-align: center;
+  }
+}
+
+// Footer
+.footer-top {
+  padding: 10rem;
+  // background-color: var(--color-secondary);
+  background-color: #333;
+}
+
+.footer-bottom {
+  padding-top: 2.5rem;
+  padding-bottom: 5rem;
+  background-color: var(--color-primary);
+}
+
+.footer__widget {
+  text-align: left;
+
+  &--title {
+    font-size: 2rem;
+    text-transform: uppercase;
+    color: #f7f7f7;
+  }
+}
+
+.footer__menu {
+  &--list {
+    padding: 1rem 1.5rem;
+    text-align: left;
+  }
+
+  &--item {
+    list-style: none;
+    display: block;
+    margin-bottom: 3px;
+  }
+
+  &--link:link,
+  &--link:visited {
+    text-decoration: none;
+    color: #f7f7f7;
+    font-size: 1.3rem;
+    transition: color 0.2s;
+  }
+
+  &--link:hover,
+  &--link:active {
+    color: var(--color-tertiary);
+  }
+}
+
+.section-calculator {
+  padding: 10rem 0;
+  background-color: #f7f7f7;
+}
+
+.section-transaction {
+  padding: 5rem 0;
+}
+
+.section-terms-and-conditions {
+  padding-top: 3rem;
+  padding-bottom: 10rem;
+  line-height: 1.5;
+  h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    text-transform: uppercase;
+  }
+
+  h3 {
+    font-size: 2.2rem;
+    font-weight: 400;
+    color: var(--color-primary);
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+
+  p {
+    font-size: 1.6rem;
+    margin: 0.8rem 0;
+    line-height: 1.6;
+  }
+
+  ul,
+  ol {
+    font-size: 1.4rem;
+    margin: 1rem 0;
+    line-height: 1.6;
+  }
+
+  li {
+    margin: 0.5rem 0;
+  }
+}

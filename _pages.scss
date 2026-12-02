@@ -1,0 +1,299 @@
+/*------------------
+	About Page
+--------------------*/
+.about-header {
+  width: 100vw;
+  height: 30rem;
+  background-image: linear-gradient(
+      to right bottom,
+      rgba(0, 0, 0, 0.65),
+      rgba(0, 0, 0, 0.65)
+    ),
+    url(../img/bg-banner.jpg);
+  background-size: cover;
+  margin-bottom: 6rem;
+  position: relative;
+}
+
+.section-about-us .container {
+  position: relative;
+}
+
+.about-img {
+  height: 100%;
+  margin: 8rem auto;
+  position: absolute;
+  top: 0;
+  left: -12rem;
+
+  @include respond(tab-port) {
+    margin: 4rem auto;
+    position: relative;
+    top: 0;
+    left: 0;
+  }
+}
+
+.about-image {
+  width: 100%;
+}
+
+.section-about-us {
+  padding: 15rem 0;
+  background-color: #f7f7f7;
+  margin-top: -6rem;
+}
+
+.counters {
+  padding: 40px 20px;
+  border-top: 1px solid lightblue;
+  color: #fff;
+}
+
+.counters .contain {
+  display: grid;
+  grid-gap: 30px;
+  grid-template-columns: repeat(4, 1fr);
+  text-align: center;
+
+  @include respond(tab-port) {
+    grid-gap: 0;
+    grid-template-columns: 1fr;
+  }
+}
+
+.contain > div {
+  margin-bottom: 4rem;
+}
+
+.counters .contain div div {
+  font-size: 4rem;
+  // padding: 5px 0;
+}
+
+.counters .contain div h3 {
+  font-size: 1.8rem;
+  margin: 0 auto;
+}
+
+.counters .contain div i {
+  font-size: 6rem;
+}
+
+/* Our Team */
+.section-team {
+  padding: 10rem 0;
+  background-color: #fff;
+}
+.container1 {
+  display: flex;
+  flex-wrap: wrap;
+  text-align: center;
+  justify-content: center;
+}
+
+.container1 .card {
+  width: 330px;
+  height: 416px;
+  padding: 60px 30px;
+  margin: 20px;
+  background-color: #f2f2f2;
+  box-shadow: 10px 10px 20px #d2dce9, -8px -8px 16px #ffff;
+  border-radius: 20px;
+}
+
+.container1 .card .content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.container1 .card .content .imgBx {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  position: relative;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.container1 .card .content .imgBx img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.container1 .card .content .contentBx h4 {
+  color: #72147e;
+  /* color: #555; */
+  font-size: 18px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.container1 .card .content .contentBx h5 {
+  color: #555;
+  /* color: #555; */
+  font-size: 14px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.container1 .card .content .sci {
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.container1 .card .content .sci a {
+  text-decoration: none;
+  font-size: 20px;
+  margin: 5px;
+  color: #f21170;
+  transition: color 0.2s;
+}
+
+.container1 .card .content .sci a:hover {
+  color: #0196e3;
+}
+
+.section-certification {
+  padding: 5rem 0;
+  background-color: #f7f7f7;
+}
+
+.certificate {
+  width: 330px;
+  height: auto;
+  margin: 0 auto;
+}
+
+/*----------------------
+	Investment Plans Page
+------------------------*/
+.investment-header {
+  width: 100vw;
+  height: 30rem;
+  background-image: linear-gradient(
+      to right bottom,
+      rgba(0, 0, 0, 0.65),
+      rgba(0, 0, 0, 0.65)
+    ),
+    url(../img/bg-banner.jpg);
+  background-size: cover;
+  margin-bottom: 6rem;
+  position: relative;
+}
+
+.section-investment-plans {
+  padding-top: 5rem;
+  padding-bottom: 10rem;
+}
+
+/*------------------
+	Affiliate Page
+--------------------*/
+.section-why-us {
+  padding: 10rem 0;
+  background-color: #f7f7f7;
+}
+.affiliate-svg {
+  fill: var(--color-tertiary);
+}
+
+.info {
+  font-size: 1.2rem;
+  color: #f2f2f2;
+}
+
+.hovered {
+  background-color: var(--color-primary);
+}
+
+.affiliate-info {
+  padding: 5rem 0;
+}
+
+.amount-paid,
+.total-affiliate,
+.countries {
+  margin: 4rem auto;
+}
+
+.amount {
+  font-size: 6rem;
+  font-weight: bold;
+}
+
+.amount-details {
+  font-size: 1.8rem;
+  color: var(--color-secondary);
+}
+
+/*------------------
+	Forex Page
+--------------------*/
+.section-forex {
+  padding-top: 5rem;
+  padding-bottom: 10rem;
+}
+
+.widget {
+  margin: 0 auto;
+}
+
+.forex-paragraph {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.section-cryptocurrency-data {
+  padding: 10rem 0;
+}
+
+.section-forex-heat-map {
+  padding: 10rem 0;
+}
+
+/*------------------
+	Contact Page
+--------------------*/
+.section-contact {
+  padding: 10rem 0;
+}
+
+.contact-paragraph {
+  font-size: 2rem;
+}
+
+.navigator {
+  position: absolute;
+  top: 10rem;
+  left: 22rem;
+  font-size: 2rem;
+  color: #fff;
+
+  @media only screen and (max-width: 992px) {
+    left: 10rem;
+  }
+}
+
+.navigator h3 {
+  font-size: 4rem;
+  color: #fff;
+  text-transform: capitalize;
+  display: inline-block;
+}
+
+.navigator a {
+  text-decoration: none;
+  color: var(--color-tertiary);
+  margin-right: 0.5rem;
+}
+
+.navigator span {
+  margin-left: 0.5rem;
+}

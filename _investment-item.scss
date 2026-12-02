@@ -1,0 +1,117 @@
+/*------------------
+investment items
+--------------------*/
+
+.investment-item {
+	background-color: #ffffff;
+	box-shadow: 10px 10px 20px #d2dce9;
+	border-radius: 10px;
+	overflow: hidden;
+	text-align: center;
+	margin-bottom: 3rem;
+}
+
+.investment-item .content {
+	padding: 3rem 4.5rem;
+	color: #333;
+}
+
+.investment-item .content .investment-title {
+	font-size: 2rem;
+	text-transform: uppercase;
+}
+
+.investment-item .content p {
+	font-size: 1.4rem;
+}
+
+.investment-price {
+	padding: .5rem 1rem;
+	border: 1px solid var(--color-primary-light);
+	background-color: #f2f2f2;
+	border-radius: 5px;
+	margin-top: 25px;
+}
+
+.price {
+	font-size: 42px;
+	color: var(--color-primary);
+	font-weight: 300;
+	margin: .5rem 0;
+}
+
+.investor-details {
+	display: flex;
+	margin-top: 3rem;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.icon-item {
+	max-width: 50%;
+	display: flex;
+	margin-bottom: 10px;
+	align-items: center;
+}
+
+.icon {
+	width: 6rem;
+	height: 6rem;
+	border: 1px solid var(--color-primary-light);
+	border-radius: 50%;
+	line-height: 5.7rem;
+	font-size: 3.8rem;
+	color: var(--color-tertiary);
+}
+
+.investor-content {
+	padding-left: 15px;
+	text-align: left;
+}
+
+.investor-content span {
+	font-size: 2.8rem;
+	font-weight: 700;
+	color: var(--color-tertiary);
+	line-height: 1;
+}
+
+.investor-content p {
+	font-size: 1.4rem;
+	text-transform: capitalize;
+	margin-top: 5px;
+}
+
+.investor-shares {
+	display: flex;
+	padding: 10px 0;
+	background-color: #f4f4f4;
+	margin-top: 3rem;
+	border-radius: 10px;
+	box-shadow: 0 .3rem 1rem 0 rgba(44, 41, 143, 0.30);
+	align-items: center;
+	justify-content: space-between;
+}
+
+.share-item:not(:last-child){
+	width: calc(100% / 3);
+	height: auto;
+	padding: 0 10px;
+	text-align: center;
+	border-right: 1px solid var(--color-primary-light);
+}
+
+.share-item .caption {
+	font-size: 1.2rem;
+	text-transform: uppercase;
+}
+
+.share-item .amount {
+	font-size: 2.4rem;
+	color: var(--color-tertiary);
+	margin-top: 5px;
+}
+
+.span {
+	display: inline-block;
+}

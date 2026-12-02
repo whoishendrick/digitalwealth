@@ -1,0 +1,67 @@
+.footer-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.subscribe-form {
+    display: flex;
+    // flex: 0 0 100%;
+    width: 100%;
+    flex-wrap: nowrap;
+    height: 3.5em;
+    align-items: center;
+
+    // @include respond(tab-port){
+    //     flex: 0 0 50%;
+    // }
+}
+.subscribe-form > input[type=email] {
+    padding-left: 2rem;
+    padding: 1rem 3.5rem;
+    max-width: 60rem;
+    border: 1px solid #f7f7f7;
+    border-radius: 10rem;
+    height: inherit;
+    color: #f7f7f7;
+    font-size: 1.6rem;
+}
+
+.subs_button {
+    max-width: 20rem;
+    padding: 1rem 3rem;
+    border: 1px solid transparent;
+    background: linear-gradient(to right bottom, var(--color-tertiary), var(--color-tertiary-dark));
+    background-color: var(--color-tertiary-light);
+    border-radius: 10rem;
+    font-size: 1.8rem;
+    color: #fff;
+    margin-left: -5rem;
+    text-transform: uppercase;
+    line-height: 3.5rem;
+    margin-top: -1.4rem;
+    transition: all .2s;
+
+    &:hover {
+        background-color: var(--color-tertiary-dark);
+    }
+
+    &:active {
+        transform: translateY(2px);
+    }
+}
+
+.input-field {
+    font-size: 1.6rem;
+    margin-bottom: 2.5rem;
+    position: relative;
+}
+
+.input-field input {
+    font-size: 1.6rem;
+}
+
+.input-field > label {
+    font-size: 1.5rem;
+    margin-bottom: auto;
+    
+}

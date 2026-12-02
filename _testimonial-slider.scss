@@ -1,0 +1,254 @@
+.test-in-wrap{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    background: url(img/celine-lityo-AmfF0F0eiS0-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+    text-align: center;
+    justify-content: center;
+}
+
+.test-in{
+    width: 100%;
+    height: auto;
+    margin: 0 2px;
+}
+
+.test-in-content {
+    width: 100%;
+    height: auto;
+    position: relative;
+    background-color: #fff;
+    padding: 25px 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.test-in-content::before {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    content: "";
+    background-color: #fff;
+    transform: rotate(45deg);
+    bottom: -10px;
+    left: 0;
+    margin: auto;
+    right: 0;
+
+}
+
+.image{
+    width: 8rem;
+    height: 8rem;
+    border: 4px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 1.5rem 2rem rgba(0,0,0,.2);
+    display: inline-block;
+    /* text-align: center;
+    margin: 30px auto; */
+}
+
+.set-bg{
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center 0;
+}
+
+.test-in-content h1 {
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #262626;
+    font-weight: 500;
+}
+
+
+.test-in-content p {
+    font-size: 14px;
+    color: #aaa;
+    font-weight: 300;
+    line-height: 25px;
+}
+
+.test-in-image{
+    width: 100%;
+    height: auto;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.test-in-image h2 {
+    font-size: 16px;
+    /* color: #fff; */
+    font-weight: 500;
+}
+
+.test-in-image h2 span {
+    font-size: 14px;
+    line-height: 25px;
+    font-weight: 300;
+}
+
+#testimonial-slider .owl-nav{
+    padding-top: 15px;
+}
+
+#testimonial-slider .owl-prev,
+#testimonial-slider .owl-next {
+	width: 50px;
+	height: 50px;
+	display: inline-block;
+	background: #cbd3df;
+	color: #fff;
+	font-size: 24px;
+	text-align: center;
+	margin-right: 10px;
+	border-radius: 50%;
+	padding-top: 8px;
+    
+}
+
+#testimonial-slider .owl-prev:active,
+#testimonial-slider .owl-next:active{
+    background-color: #72147e;
+}
+
+
+
+
+
+
+
+
+
+
+// .testimonial-meta-slider {
+//     position: relative;
+//     width: 30rem;
+// }
+
+// .testimonial-text-slider{
+//     overflow: hidden;
+// }
+
+// .author-meta{
+//     padding: 5rem 0 7rem;
+//     position: relative;
+//     text-align: center;
+// }
+
+// .author-meta:last-child {
+//     margin-right: 0;
+// }
+
+// .author-avatar {
+//     width: 8rem;
+//     height: 8rem;
+//     border: 4px solid #fff;
+//     border-radius: 50%;
+//     box-shadow: 0 1.5rem 2rem rgba(0,0,0,.2);
+//     display: inline-block;
+// }
+
+// .author-name {
+//     position: absolute;
+//     width: 28rem;
+//     left: -50%;
+//     bottom: -10px;
+//     margin-left: -50px;
+//     text-align: center;
+//     visibility: hidden;
+
+//     h4 {
+//         font-size: 2.2rem;
+//         color: #555;
+//         position: relative;
+//     }
+// }
+
+
+// .center .author-meta {
+//     top: -6px;
+// }
+
+// .center .author-name {
+//     visibility: visible;
+// }
+
+// .center .author-avatar{
+//     width: 100px;
+//     height: 100px;
+// }
+
+// .testimonial-text p {
+//     font-size: 2.2rem;
+// }
+
+// .testimonial-text-slider .owl-nav{
+//     padding-top: 15px;
+// }
+
+// .testimonial-text-slider .owl-prev,
+// .testimonial-text-slider .owl-next {
+// 	width: 50px;
+// 	height: 50px;
+// 	display: inline-block;
+// 	background: #cbd3df;
+// 	color: #fff;
+// 	font-size: 24px;
+// 	text-align: center;
+// 	margin-right: 10px;
+// 	border-radius: 50%;
+// 	padding-top: 8px;
+// }
+
+// .set-bg{
+//     background-size: cover;
+//     background-repeat: no-repeat;
+//     background-position: center 0;
+// }
+
+// .mb-3{
+//     margin-bottom: 3rem !important;
+// }
+
+// @include respond(tab-port){
+//     .testimonial-text{
+//         padding: 0 40px;
+//     }
+//     .testimonial-text-slider .owl-nav{
+//         padding-top: 0;
+//         position: absolute;
+//         top: 50%;
+//         margin-top: -45px;
+//         left: 0;
+//         width: 100%;
+//         clear: both;
+//     }
+//     .testimonial-text-slider .owl-next{
+//         float: right;
+//         // margin-left: 20rem;
+//     }
+
+//     .testimonial-text-slider .owl-prev{
+//         float: left;
+//     }
+
+//     .testimonial-meta-slider{
+//         margin: auto;
+//     }
+
+//     .author-meta {
+//         padding-top: 0;
+//     }
+
+//     .author-name{
+//         position: relative;
+//         top: 0;
+//         left: 20%;
+//     }
+// }

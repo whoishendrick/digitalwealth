@@ -1,0 +1,77 @@
+/* Tab container */
+.tab-container{
+    width: 100%;
+    height: 100%;
+    background-color: #fff;
+    box-shadow: 0 0 3rem rgba(0,0,0,.3);
+    overflow: auto;
+}
+
+.tab-container .button-container {
+    height: 15%;
+    background-color: #ddd;
+}
+
+.tab-container .button-container button {
+    width: 50%;
+    height: 100%;
+    float: left;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 1rem;
+    font-size: 2rem;
+    background-color: #72147e;
+    color: white;
+}
+
+.tab-container .button-container button:hover {
+    background-color: #9a1baa;
+}
+
+.tab-container .tabPanel {
+    height: 85%;
+    background-color: gray;
+    color: white;
+    text-align: center;
+    padding: 10rem;
+    box-sizing: border-box;
+    display: none;
+}
+
+.table-transaction{
+    border-collapse: collapse;
+    margin: 2rem auto;
+    font-size: 1.4rem;
+    min-width: 50rem;
+    border-radius: 5px 5px 0 0;
+    box-shadow: 0 0 3rem rgba(0,0,0,.2);
+    color: #333;
+}
+
+.table-transaction thead tr {
+    background-color: #9a1baa;
+    color: #fff;
+    text-align: left;
+    font-size: 1.6rem;
+}
+
+.table-transaction th,
+.table-transaction td {
+    padding: 1.2rem 1.5rem;
+    text-transform: capitalize;
+}
+
+.table-transaction tbody tr {
+    border-bottom: 1px solid #ddd;
+}
+
+.table-transaction tbody tr:nth-of-type(even){
+    background-color: #f3f3f3;
+    color: #9a1baa;
+    font-weight: bold;
+}
+
+.table-transaction tbody tr:last-of-type{
+ border-bottom: 2px solid #9a1baa;
+}
